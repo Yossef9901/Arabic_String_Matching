@@ -45,17 +45,9 @@ The optional baseline runner downloads and verifies the pinned header library, c
 
 Run `latexmk -pdf -outdir=../build manuscript.tex` from `paper/` with a current TeX Live installation. The author kit is Dagstuhl LIPIcs v2021.1.3. The delivered PDF was compiled with Tectonic 0.15.0. To use the same engine, run `tectonic --reruns 2 --outdir ../build manuscript.tex` from `paper/` after creating `build/`. Tectonic may fetch its TeX bundle on first use. Final chart and table inputs are generated from the raw results. Actual contributions and the three case interpretations await team confirmation.
 
-## Publish after team review
+## Public repository
 
-Create an empty public repository named `Arabic_String_Matching` under the team's chosen GitHub account. From this project directory, run the following with your owner name substituted. Coordinate the commit and upstream URL with the team.
-
-```text
-git init -b main
-git add .
-git commit -m "Add reproducible Topic 15 experiments and course deliverables"
-git remote add origin https://github.com/YOUR_TEAM_OWNER/Arabic_String_Matching.git
-git push -u origin main
-```
+[github.com/Yossef9901/Arabic_String_Matching](https://github.com/Yossef9901/Arabic_String_Matching)
 
 The recorded runs predate the first repository commit. Their source digests identify the timed implementations.
 
