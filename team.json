@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Youssef Mohamed Abdelaziz Hassan",
+    "role": "KMP, project integration, research question and introduction"
+  },
+  {
+    "name": "Hanin Abdallah Ibrahim Hamed",
+    "role": "Boyer–Moore–Horspool, library baselines, algorithm complexity and performance"
+  },
+  {
+    "name": "Eman Fathy Abdelfattah Ibrahim",
+    "role": "Arabic and English datasets, UTF-8, bytes versus Unicode code points"
+  },
+  {
+    "name": "Hager Wagdy Mahmoud El-Sherbiny",
+    "role": "Correctness and randomized tests, benchmarking and performance measurement"
+  },
+  {
+    "name": "Mohamed Walid Farag Farag Mohamed",
+    "role": "Aho–Corasick, multiple-pattern matching and transition-map ablation"
+  },
+  {
+    "name": "Zeina Ahmed Mohamed Salem",
+    "role": "Statistical analysis, Wilcoxon tests, charts and interpretation"
+  }
+]

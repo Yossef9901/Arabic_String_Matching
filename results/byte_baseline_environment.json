@@ -1,0 +1,32 @@
+{
+  "library": "StringZilla 4.6.2",
+  "library_url": "https://codeload.github.com/ashvardanian/StringZilla/zip/refs/tags/v4.6.2",
+  "library_archive_sha256": "2d9e8b1a3cc75ac315c8feab9eeb95982ba97db8e4a6918c057960cd7e037373",
+  "run_utc": "2026-12-16T18:59:45+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "compiler": "g++.exe (Rev4, Built by MSYS2 project) 16.2.0",
+  "source_sha256": {
+    "scripts/byte_baseline.cpp": "4d800579ae09a7302a2f9050312dba8f9975c5381392a826c53ae074b47d0ba5",
+    "scripts/byte_baseline.py": "d16be3abbc6ea264ac17dd7e9d3ae7395aa582d33c33de147dc17381c0f8daa7",
+    "src/match.hpp": "a9099753fb4cad9ba7bfa4623bc24313270276284dea64c80c2295d1430e5354",
+    "tests/test.hpp": "6a7b5e670d160f8e1f270d344ec59ac734e4758f6d439d5bcf9a5234d14e6598"
+  },
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-pedantic",
+    "-finput-charset=UTF-8",
+    "-fexec-charset=UTF-8",
+    "-march=x86-64-v3"
+  ],
+  "encoding": "bytes",
+  "kernel": "sz_find_haswell (AVX2)",
+  "seed": 1502026,
+  "warmups": 3,
+  "repetitions": 9,
+  "packaged_analysis_sha256": "d9b94b34a61ebc9f8846ad1e6fb0400e8ce2209300a79e5e7594bf6011ad13fc",
+  "packaged_analysis_change": "Postprocessing now exports the paper's LaTeX table from the unchanged timings."
+}

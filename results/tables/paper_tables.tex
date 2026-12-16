@@ -1,0 +1,25 @@
+\begin{table}[htbp]\centering
+\caption{Median search times in microseconds across evaluation instances. Bold marks the lowest of the five entries in each row. Stars mark primary algorithms that differ from the fastest primary algorithm in that row at Holm-adjusted \(p<0.05\).}
+\label{tab:main}\begin{tabular}{lllrrrrr}\toprule
+Language & Unit & Queries & Naive & KMP & BMH & std BMH & AC hash\\\midrule
+Arabic & bytes & 1 & 126.2 & 119.8\(^{*}\) & 25.4 & \textbf{24.9} & 391.1\(^{*}\)\\
+Arabic & points & 1 & 36.6 & \textbf{23.6} & 39.1\(^{*}\) & 44.8 & 86.3\(^{*}\)\\
+Arabic & bytes & 16 & 2664.1 & 2181.4\(^{*}\) & 395.9 & \textbf{378.1} & 642.6\(^{*}\)\\
+Arabic & points & 16 & 827.8 & 504.8\(^{*}\) & 841.2\(^{*}\) & 1008.5 & \textbf{322.8}\\
+English & bytes & 1 & 42.3 & 30.4\(^{*}\) & 16.4 & \textbf{15.2} & 99.5\(^{*}\)\\
+English & points & 1 & 41.6 & \textbf{30.8} & 42.5\(^{*}\) & 43.8 & 99.2\(^{*}\)\\
+English & bytes & 16 & 1096.1 & 666.4\(^{*}\) & 307.2 & \textbf{297.1} & 366.8\(^{*}\)\\
+English & points & 16 & 1051.8 & 624.6\(^{*}\) & 912.9\(^{*}\) & 1055.3 & \textbf{369.7}\\
+\bottomrule\end{tabular}\end{table}
+
+\begin{table}[htbp]\centering
+\caption{Selected paired contrasts across twelve books. Ratios below one favour the numerator. The full 56-test family is included in the reproducibility package.}
+\label{tab:tests}\begin{tabular}{llrrr}\toprule
+Comparison & Arabic workload & Ratio & Raw \(p\) & Holm \(p\)\\\midrule
+KMP/BMH & single, bytes & 5.17 & 0.00049 & 0.0273\(^{*}\)\\
+KMP/BMH & single, points & 0.61 & 0.00049 & 0.0273\(^{*}\)\\
+BMH/AC hash & multi, bytes & 0.63 & 0.00049 & 0.0273\(^{*}\)\\
+BMH/AC hash & multi, points & 2.53 & 0.00049 & 0.0273\(^{*}\)\\
+AC tree/AC hash & multi, bytes & 0.62 & 0.00049 & 0.0273\(^{*}\)\\
+AC tree/AC hash & single, points & 1.27 & 0.00049 & 0.0273\(^{*}\)\\
+\bottomrule\end{tabular}\end{table}

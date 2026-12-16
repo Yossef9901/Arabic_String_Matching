@@ -1,0 +1,39 @@
+{
+  "run_utc": "2026-12-16T17:55:41+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "machine": "AMD64",
+  "logical_cpus": 12,
+  "compiler": "g++.exe (Rev4, Built by MSYS2 project) 16.2.0",
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-pedantic",
+    "-finput-charset=UTF-8",
+    "-fexec-charset=UTF-8"
+  ],
+  "commit": null,
+  "source_sha256": "d8788772dac9c141350991855bc932ee47f3fe8e8f704d7b8753a66b41011e42",
+  "seed": 1502026,
+  "repetitions": 9,
+  "warmups": 3,
+  "sources": {
+    "Arabic": [
+      "arb-vd",
+      "48a7267f2ee97a05381e6a8d5c153b5b72c7083a30994e189e80da041a74d1f6"
+    ],
+    "English": [
+      "eng-kjv2006",
+      "617eef445fe64f19bc8477c1036f69fa1637bf47945bc287b87a43d411d2d1a5"
+    ]
+  },
+  "python": "3.13.13",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "matplotlib": "3.10.9",
+    "scipy": "1.17.1"
+  }
+}

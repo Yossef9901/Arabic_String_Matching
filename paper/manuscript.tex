@@ -1,0 +1,157 @@
+\documentclass[a4paper,UKenglish]{lipics-v2021}
+\usepackage{booktabs}
+\hideLIPIcs
+\graphicspath{{../results/figures/}}
+\bibliographystyle{plainurl}
+
+\title{Exact String Matching on Arabic Text: An Experimental Comparison of KMP, Boyer--Moore--Horspool, and Aho--Corasick}
+\titlerunning{Exact String Matching on Arabic Text}
+\input{team.tex}
+\authorrunning{Topic 15 project team}
+\Copyright{Topic 15 project team}
+\ccsdesc[500]{Theory of computation~Pattern matching}
+\keywords{exact string matching, UTF-8, Arabic, experimental algorithms}
+\newcommand{\AC}{Aho--Corasick}
+\newcommand{\fig}[4]{\begin{figure}[#1]\centering\includegraphics[width=#2\linewidth]{#3}\caption{#4}\label{fig:#3}\end{figure}}
+
+\begin{document}
+\nolinenumbers
+\maketitle
+
+\begin{abstract}
+Exact matching on Arabic UTF-8 can operate directly on encoded bytes or on decoded Unicode code points. Both representations identify the same literal occurrences, but they change the symbol stream and the cost of transition or skip lookup. We compare Knuth--Morris--Pratt, Boyer--Moore--Horspool and Aho--Corasick in C++17 on paired Arabic Van Dyck and English King James book prefixes. We evaluate single patterns and dictionaries of sixteen patterns across twelve book pairs, and use five additional text lengths for scaling. In both languages, Horspool had the lowest median search time of the three algorithms on bytes. On code points, Knuth--Morris--Pratt led for single patterns and hash-based Aho--Corasick led for sixteen patterns. In Arabic code-point dictionaries, repeated Horspool took 2.53 times as long as hash-based Aho--Corasick on the median paired book (Holm-adjusted \(p=0.0273\)). Changing only the Aho--Corasick transition container reduced the Arabic multi-pattern byte time ratio to 0.62 for tree versus hash. Conversion and preprocessing can change the practical ranking for one-shot searches. These observations are specific to the tested implementations, texts and hardware.
+\end{abstract}
+
+\section{Introduction}
+Exact matching answers whether a sequence occurs at a position and, often, where all of its occurrences begin. This operation supports concordances, literal search, document processing and verification of text pipelines. A searchable Arabic corpus can arrive in UTF-8, while a downstream program may already hold decoded characters. The same theoretical string algorithm can run in either environment. Its loop sees a different number of input symbols and can require a different lookup structure. A practical ranking that ignores those two changes can mislead a system designer.
+
+A code point denotes a Unicode scalar in this study. It does not necessarily denote a user-perceived character. For example, one Arabic letter and a combining vowel mark form two units under the code-point model. Their UTF-8 encoding takes more than two bytes. Searching for the letter followed by the mark is different from searching for an unmarked spelling of the same word. We preserve literal equality and diacritics. This choice keeps language-specific normalization outside the experiment and makes both representations comparable through the byte offsets of their results.
+
+\paragraph{Research question.}
+Do KMP, Boyer--Moore--Horspool, and Aho--Corasick rank differently on Arabic UTF-8 text than on English text, and does working on bytes versus Unicode code points affect their performance?
+
+\paragraph{Hypotheses.}
+A byte-based Horspool implementation can inspect relatively few positions with a compact direct skip table. We expect it to perform well for single patterns. Decoding Arabic should be more beneficial to a scanning algorithm such as KMP than decoding largely ASCII English. For dictionaries, we expect the shared traversal of \AC{} to become more valuable as the number of separately searched patterns increases. These expectations concern search time. A standalone literal query also incurs setup and, for code-point matching on raw UTF-8, decoding.
+
+\paragraph{Contributions.}
+\begin{itemize}
+\item We implement and validate a common all-occurrences interface for three classic algorithms, a naive oracle, and an established C++ library searcher.
+\item We create a paired Arabic--English benchmark from two editions of the same genre, distinguish single queries from sixteen-pattern dictionaries, and release within-instance timing distributions and instance-level statistical contrasts.
+\item We measure the effect of representation, isolate one transition-container change in \AC{}, and compare measured scaling and event counts to the expected costs.
+\end{itemize}
+
+\section{Related work}
+\paragraph{Foundations.} Knuth, Morris and Pratt use border information to avoid revisiting input characters and obtain linear worst-case time for exact single-pattern matching~\cite{kmp}. Boyer and Moore extract skip information from right-to-left comparisons~\cite{bm}. Horspool simplifies the skip mechanism using the text symbol aligned with the pattern's last position~\cite{horspool}. Aho and Corasick construct a finite-state machine for a complete dictionary and report dictionary occurrences during one traversal~\cite{ac}. The choice between one scan and skipping may require different structures even when the variants implement the same occurrence semantics.
+
+\paragraph{Practical single-pattern comparisons.} Hume and Sunday study practical search performance and the effect of implementation choices~\cite{hume}. Lecroq evaluates string matchers across alphabet and pattern conditions, showing that a ranking depends on those conditions~\cite{lecroq}. Faro and Lecroq broaden the experimental comparison to a large family of exact matchers~\cite{faro}. Work on distances between \(q\)-gram occurrences shows that skip opportunities can be combined with a linear-time guarantee~\cite{qgram}. We use two controlled pattern lengths and compare byte and code-point layouts side by side. Our result concerns a focused comparison of classic algorithms. The experimental settings of these studies do not provide a same-instance timing target.
+
+\paragraph{Multi-pattern engineering.} Modern engines such as Hyperscan use SIMD and combine automata and literal anchors to handle large rule sets~\cite{wang}. Our \AC{} representations keep the automaton logic fixed and vary only the class of sparse transition container. This exposes a different question from throughput at large rule-set sizes or regular-expression search. The GNU C++17 Horspool searcher serves as a portable, established library cross-check for single-literal search~\cite{stdlib}. Repeating it gives a like-for-like dictionary workload. We also benchmark the StringZilla AVX2 exact byte finder~\cite{stringzilla} as a modern SIMD baseline on the byte inputs.
+
+\section{Algorithms and implementation}
+Let \(n\) be text length in symbols, \(m\) be single-pattern length, \(P\) be total dictionary length, \(k\) be dictionary size, and \(z\) be the number of reported occurrences including duplicates. Byte mode uses \texttt{std::string}. Code-point mode uses \texttt{std::u32string}. Work bounds use the length in the active representation.
+
+\paragraph{Naive baseline.}
+At each eligible start the algorithm compares left to right until a mismatch or a complete match. It requires no table and has worst-case \(O(nm)\) comparisons. Testing each offset yields overlapping matches automatically. This simple approach creates a reference independent of failure links or skip tables.
+
+\paragraph{Knuth--Morris--Pratt.}
+Prefix table entry \(j\) records the longest proper prefix of the pattern that is a suffix of its first \(j+1\) symbols. During scanning, a mismatch after \(j\) matched symbols allows the state to fall back through this table. The current input symbol is tested against the resumed prefix, and a complete match is followed by a fallback to the longest proper border. Both scan and prefix construction are linear because the matched-prefix length increases by at most one per symbol and every fallback decreases it. Pattern setup takes \(O(m)\) time and space. Search takes \(O(n+z)\). Repeating over a dictionary takes \(O(kn+z)\) after total \(O(P)\) setup.
+
+\paragraph{Boyer--Moore--Horspool.}
+A skip entry for a symbol is the distance from its rightmost occurrence before the last pattern position to that final position. A missing entry gives shift \(m\). Comparisons run backwards from the aligned final position. After either a mismatch or a match, the aligned text symbol determines the shift. This procedure accounts for overlap because an earlier occurrence of that aligned symbol restricts how far the algorithm can skip. We allocate a 256-entry direct byte table and use a sparse hash table for code points. Byte setup takes \(O(256+m)\). Code-point setup takes expected \(O(m)\). The scan has an \(O(nm)\) worst case in symbol comparisons. Large average skips can reduce work substantially.
+
+\paragraph{Standard-library baseline.}
+We use the libstdc++ implementation of \texttt{std::boyer\_moore\_horspool\_searcher}. After a hit, a wrapper starts the next library search one symbol past the previous start to preserve overlaps. The library is compiled in the same translation unit and uses the same optimization flags as the custom matchers. Call boundaries and duplicate work across restarts can differ from the custom method. Library operation counts are unavailable without changing the searcher or its comparison path.
+
+\paragraph{\AC{}.}
+The trie stores edge labels, failure links, lists of IDs ending at each node, and a link to the next terminal on the failure chain. We build failure and terminal links breadth-first. During a search, on a missing edge the state follows a failure link until an edge is available or the root is reached. Output links visit terminal states and enumerate all matching IDs. Trie space is \(O(P+k)\). With expected constant-time map access, the structural search bound is expected \(O(n+z)\) since failures reduce depth and successful transitions increase it by one. If \(\Delta\) is maximum branching degree, an ordered tree gives \(O(n\log(1+\Delta)+z)\). The sparse construction inserts \(P\) symbols and may walk multiple failure edges while constructing individual links. With maximum pattern length \(L\), a conservative upper bound on construction is \(O(PL)\) edge lookup attempts, in addition to queue operations. We do not complete a dense transition matrix or copy output lists down failure links.
+
+\paragraph{Semantics and coordinates.}
+A match is a pair consisting of a zero-based pattern ID and the start offset. We report every overlapping occurrence, preserve duplicates as distinct IDs and define empty patterns to have no matches. Valid UTF-8 encodes scalar values without a leading byte that can be confused with a continuation byte~\cite{utf}. A valid nonempty pattern therefore cannot start in the middle of an encoded scalar when it matches a valid text. For audit runs, the decoder records each scalar's starting byte offset and verifies exact equality of sorted hit pairs in a common coordinate system. Timing runs collect a count, excluding output-vector allocation and sorting. Invalid UTF-8 is rejected by the decoder.
+
+\section{Experimental design}
+\paragraph{Public texts.}
+The input editions are eBible Arabic Van Dyck and English King James (2006), each listed as public domain by the distributor~\cite{ebible}. We take one 16,384-code-point prefix from each of twelve corresponding books. The set includes Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, 1 Samuel, 2 Samuel, Matthew, Mark, Luke and John. These books supply distinct blocks for inference. Comparing editions of the same genre reduces one source of variation. Their translation choices, chapter headings, display conventions and exact verse coverage can still differ. Equal code-point length does not imply equal byte length.
+
+We strip each chapter file's UTF-8 BOM, order chapters numerically and separate them with a line feed. Capitalisation, titles, source line endings, whitespace, punctuation and Arabic marks remain unchanged. All algorithms receive identical texts and pattern sets. The package records archive and instance hashes, sizes and pattern strings.
+
+\paragraph{Workloads.}
+Each book and language provides present and absent single-query instances at both four and twelve symbols. A fifth instance contains sixteen distinct patterns, four from each condition. Present patterns are seeded fragments. Absent patterns change one interior symbol using a small set of script letters and are checked for absence. Patterns start at a letter and do not contain line breaks. The seed is 1502026 with a deterministic book-index offset. This procedure controls length and presence and is designed for comparison, while real query popularity and word boundaries are unmodelled.
+
+For descriptive scaling we reserve Genesis and use nested prefixes of \(2{,}048\), \(8{,}192\), \(16{,}384\), \(65{,}536\) and \(131{,}072\) code points. Each language uses a fixed twelve-symbol query and a fixed sixteen-pattern dictionary selected from the shortest prefix. The patterns remain present at every size. As the windows share source text and patterns, we exclude them from statistical inference.
+
+\paragraph{Correctness.}
+Fixed tests cover empty inputs and dictionaries, long patterns, repetition, overlap, duplicate IDs, suffix links, diacritics, literal encoding differences, supplementary-plane symbols and embedded zero bytes. We also check seven invalid UTF-8 inputs and 1,000 seeded random trials. Each configuration validates positions against the naive byte-coordinate result before warm-up and checks hit counts during timing.
+
+\paragraph{Measurement.}
+We used a Windows 11 machine (build 26300) with an AMD Ryzen 5 PRO 6650U and 12 logical CPUs. The single-threaded benchmark was compiled with MSYS2 UCRT64 GCC 16.2.0 (Rev4), \texttt{-std=c++17 -O3}, UTF-8 source and execution character sets, and warning flags. The harness times search and pattern construction separately using \texttt{steady\_clock}. Patterns are prepared before their search, and only the scan and match counting enter the search interval. We separately time text and dictionary decoding in code-point mode without offset-map materialization. File loading, input parsing, Python corpus sampling, validation and diagnostic output are outside the timed regions.
+
+Each input has three warm-ups and nine timed repetitions with a fixed shuffled matcher order per repetition. The raw CSV includes build identification, inputs, repetitions, match counts and nanosecond timings. There are 140 instances, 12 algorithm/representation combinations per instance, and 15,120 timed rows. Medians and interquartile ranges are computed per configuration. Search event counts are collected in separate runs. For KMP, BMH and naive the unit is an equality comparison, while for \AC{} it is a transition lookup attempt. These measures explain work within each implementation and do not equate the costs of the two types of event. There are no trained parameters or benchmark-dependent thresholds.
+
+\paragraph{Statistics.}
+Inference uses the twelve book blocks. For single queries we average the four log-time ratios within a book, treating the four workloads as repeated conditions for that block. For dictionaries we take the log ratio for the one instance per book. For interaction with language, we compare the relative performance contrast in Arabic with the corresponding contrast in English for each book. The effect size is the exponential of the median book-level log ratio. We use two-sided Wilcoxon signed-rank tests~\cite{wilcoxon} and adjust the family of 56 hypotheses by Holm's method~\cite{holm}. The family covers algorithm pairs, representation contrasts, the transition-container ablation and language interactions. We use adjusted \(p<0.05\) to mark significance. The twelve blocks share one genre and are not a probability sample of texts. The p-values describe consistency within this design.
+
+\section{Results}
+\input{../results/tables/paper_tables.tex}
+
+\paragraph{Single-pattern workload.}
+Among the three primary algorithms, BMH had the lowest aggregate search median on bytes in both languages. KMP led on code points in both languages. In the Arabic byte workload, the median KMP/BMH book-level ratio was 5.17. On Arabic code points it was 0.61. Both comparisons have adjusted \(p=0.0273\). The library searcher gives a close byte baseline in this regime. The Arabic aggregate median is 24.9 microseconds for libstdc++ and 25.5 for the custom BMH. These are descriptive differences against the library. Our Wilcoxon family does not test the library comparison.
+
+\fig{!htbp}{0.82}{01_single_runtime}{Single-pattern search time. Bar heights are medians of instance medians over the twelve evaluation books and four query conditions. Lower is better.}
+\fig{!htbp}{0.82}{05_multi_runtime}{Sixteen-pattern search time. Each bar summarises twelve dictionaries. Repeated baselines search all sixteen entries. Lower is better.}
+
+\paragraph{Sixteen-pattern workload.}
+For both language editions, BMH remained the fastest of the three primary algorithms on bytes. On code points, hash \AC{} had the lowest median. Its Arabic median was 322.8 microseconds, versus 841.2 microseconds for custom BMH. The paired BMH/AC ratio was 2.53 with adjusted \(p=0.0273\). In Arabic byte mode the same ratio was 0.63, again with adjusted \(p=0.0273\). A one-pass automaton can perform fewer high-level search events but still take longer than repeated skips. In the Arabic byte dictionaries, the hash automaton averaged one lookup per processed byte plus fallback attempts, and the direct-table BMH completed the entire dictionary with a faster measured scan despite more equality comparisons.
+
+\paragraph{Language and representation.}
+The winner of each encoding/workload combination was the same in the two languages. Relative margins changed among the three primary algorithms. For the byte single-pattern KMP/BMH contrast, the Arabic-to-English ratio of ratios was 2.92, with adjusted \(p=0.0273\). The corresponding code-point interaction was 0.89 with adjusted \(p=0.4702\). Thus aggregate rank agreement coexists with a language-associated difference in byte-mode margins. Since the texts match on code-point count, extra Arabic UTF-8 bytes and differing text structure both matter to this comparison. We cannot attribute the change to script alone. Figure~\ref{fig:02_language_ratio} reports the within-algorithm language ratios.
+
+Figure~\ref{fig:03_representation} shows the paired representation ratios. Arabic byte KMP had a single-pattern aggregate median of 119.8 microseconds and code-point KMP took 23.7 microseconds. The code-point cases also spent a median of about 101.8 microseconds decoding the text. This setup cost is on the same scale as the scan savings and changes the practical decision for a single search on raw bytes. If the representation persists across queries, the cost is amortised. Median pattern conversion was approximately 0.4 microseconds and median KMP setup was about 0.4 microseconds in the Arabic single-pattern point workload. In Arabic point dictionaries, median hash-AC preparation was 51.7 microseconds, versus 15.2 for repeated BMH, with the 133.5-microsecond median text decode shared across algorithms. These phase-wise medians illustrate cost magnitudes. Medians of separate phases cannot in general be summed to recover an end-to-end median.
+
+
+\section{Scaling and ablation}
+With fixed length and dictionary size, linear growth is compatible with the structural scan costs of KMP and hash \AC{}. For BMH the worst-case bound is linear in \(n\) at fixed \(m\), though skips change the constant and output density may vary. Figure~\ref{fig:04_scaling} shows the log--log response against code points. On Arabic, the point-mode exponents for the one-query curves were 0.91 (KMP), 1.20 (BMH), and 1.07 (hash AC). The dictionary exponents were 0.97, 0.99 and 1.00. On English point dictionaries they were roughly 0.66--0.78 across these algorithms. These fits describe five nested points. They cannot establish asymptotic complexity, statistical independence, or a systematic language mechanism. Prefix composition, warm buffers, frequency variation, fixed overhead and changing hit density can change slopes over this range.
+
+The \AC{} ablation replaces each hash edge map with an ordered tree. It preserves node labels, trie and failure logic, output links, match IDs, compiler and timing protocol. The Arabic byte dictionary median paired tree/hash ratio is 0.62, with adjusted \(p=0.0273\). For Arabic single queries on code points the ratio rises to 1.27, with the same adjusted \(p\). Both variants count identical transition probes. This isolates an implementation choice and provides evidence that the type and cost of lookup matter, though it does not identify which microarchitectural effect explains them. Small node fan-outs can make an ordered tree lookup cheap. Hashing, bucket accesses, branching and allocator layout are plausible contributors without hardware counter measurements.
+
+\fig{!htbp}{0.73}{04_scaling}{Genesis code-point search time against text length on log--log axes. Prefixes are nested. The same patterns are used across the sizes within each language and workload.}
+\fig{!htbp}{0.83}{06_ablation}{Paired search-time ratio for AC tree vs.\ hash transitions. Lower than one favours the tree. Stars mark Holm-adjusted \(p<0.05\).}
+
+\section{Optimized byte baseline}
+StringZilla 4.6.2 supplies the \texttt{sz\_find\_haswell} AVX2 exact byte searcher~\cite{stringzilla}. We compare it with custom and libstdc++ BMH on the original 120 evaluation instances in a separate run. Manifest hashes confirm identical inputs. Each library resumes one byte after a hit to report overlaps and runs one search per pattern. Before timing, fixed tests and 1,000 randomized byte tests checked the wrapper, and each case's complete positions were checked against brute force. All three contenders used GCC 16.2.0, \texttt{-O3 -march=x86-64-v3}, the same CPU, three warm-ups, and nine shuffled search-only repetitions. Pattern preparation for BMH occurred outside timing. The library uses repeated literal searches on dictionaries. Code-point search and specialized simultaneous dictionary search are outside this comparison.
+
+\input{../results/tables/byte_baseline.tex}
+In the supplemental run, median search times for Arabic single-pattern queries were 1.20 microseconds for StringZilla and 13.75 for custom BMH. Across paired books, custom BMH took 8.70 times as long for single patterns and 8.79 times as long for 16 patterns. Both contrasts had Holm-adjusted \(p=0.0039\) in the separate eight-comparison family. Book-level log-ratios use the same aggregation as in the main study. StringZilla had the lowest median in each byte workload in Table~\ref{tab:byte-simd}. We found no published comparison on these exact inputs and occurrence rules. Absolute timings from the two runs should be read separately since the build and timing sessions differ.
+
+\section{Instance analyses for team review}
+The timings and counts below come from the recorded main study. The explanations are proposed interpretations for review by all six team members. The saved data and the case-audit script reproduce the numeric checks.
+
+\paragraph{John, Arabic absent twelve-code-point query (instance 59).}
+The text has 30,468 bytes and 16,384 code points. The pattern occupies 21 bytes with 10 distinct byte values. Byte BMH took 27.5 microseconds with 5,386 comparisons, versus 84.6 microseconds and 33,772 comparisons for byte KMP. Both found zero matches. A deterministic replay of BMH's actual shift rule reproduced the comparison count. It visited 4,754 eligible windows, advanced 6.41 bytes on average, and shifted just two bytes at 2,671 of those windows. Shared UTF-8 bytes can shorten skips even when the encoded pattern is long. On code points BMH used fewer comparisons (2,339) but took 34.8 microseconds. Its point-mode hash lookup and byte-mode direct table are plausible contributors. We did not isolate lookup cost or profile microarchitecture. An oral explanation is that Horspool can jump past many starting positions using a cheap byte-table lookup, with jump lengths set by the pattern and aligned text symbol.
+
+\paragraph{Exodus, Arabic present four-code-point query (instance 1).}
+The same text has 30,629 bytes and 16,384 code points. The pattern is eight bytes or four points. Both representations found seven matches. Code-point KMP took 18.8 microseconds and made 16,577 comparisons. Byte KMP took 129.6 microseconds and made 41,204 comparisons. The code-point prefix table is all zeros for this pattern. A failed partial match returns to the zero-prefix state, and the loop tests the current symbol again without rewinding text. Its comparison count is only 193 above one per input point. Code-point BMH made 5,436 comparisons but took 52.4 microseconds. For an oral defense, decoded KMP handled fewer symbols and little fallback work for this pattern. A raw UTF-8 query also incurs decoding, measured separately at 96.6 microseconds. This case cannot isolate individual instruction costs.
+
+\paragraph{Matthew, Arabic sixteen-pattern dictionary (instance 45).}
+The 30,582-byte text has 16,384 code points and the dictionary contains eight four-point and eight twelve-point patterns. Every variant found 28 occurrences. On code points, hash AC took 314.3 microseconds and 19,614 transition probes. Repeated BMH took 773.3 microseconds with 55,695 equality comparisons. Across 12 Arabic books the median paired BMH/hash AC search-time ratio was 2.52854. Recomputing the signed ranks gave raw \(p=0.0004883\) and Holm-adjusted \(p=0.02734375\) across 56 main contrasts. The ratio uses twelve books. For an oral defense, one trie processes all sixteen patterns together. Lookup probes and character comparisons have different costs. Code-point preparation took 43.9 microseconds for AC versus 11.3 for BMH. On the same byte dictionary, search took 628.0 for AC and 397.7 microseconds for BMH.
+
+\section{Conclusion and limitations}
+Both editions agreed on the aggregate winners among the three primary algorithms, with different relative margins in some byte workloads. BMH led on bytes, while KMP and hash \AC{} led on code points for single patterns and dictionaries respectively. StringZilla led the separate byte comparison. Decoding can outweigh one-shot scan savings.
+
+The study covers one genre, one CPU and one nontrivial dictionary size. A common skip layout could help separate representation and lookup costs in BMH. Probe counts omit memory traffic, and the byte library uses repeated single-pattern search.
+
+\section*{Author contributions}
+The instructor approved a six-person team. \proposedcontributions{} The roles are proposed assignments pending confirmation of actual contributions. All six are assigned to review the paper and presentation. English name spellings are provisional.
+
+\section*{AI usage}
+OpenAI Codex assisted with code, testing, experiment automation, source verification, drafting and formatting. Timings came from compiled runs. The team will verify the results, interpretations and contributions before submission.
+
+\clearpage
+\bibliography{references}
+\clearpage
+\appendix
+\section{Supplementary plots}
+\fig{!htbp}{0.74}{03_representation}{Book-paired code-point/byte search-time ratios. Values below one favour code points before conversion. Stars mark Holm-adjusted \(p<0.05\).}
+\fig{!htbp}{0.74}{02_language_ratio}{Book-paired Arabic/English search-time ratios. Values above one mean the Arabic case took longer at equal code-point length. The plot shows descriptive within-algorithm ratios.}
+\fig{!htbp}{0.74}{07_operations}{Median instrumented events across evaluation books. KMP and BMH count symbol equality comparisons, while hash AC counts transition lookup attempts. These events are not interchangeable.}
+\end{document}
+

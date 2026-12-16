@@ -1,0 +1,2472 @@
+[
+  {
+    "instance": 1,
+    "language": "Arabic",
+    "book": "EXO",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 30629,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "كَذَ"
+    ],
+    "instance_sha256": "c81d93af11993b4a4c0db0b1f30e83d72b04c0898c619a28d2c65f04a4755afd"
+  },
+  {
+    "instance": 2,
+    "language": "Arabic",
+    "book": "EXO",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 30629,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "سَاَ"
+    ],
+    "instance_sha256": "a767a8e27c26b05543179d5cac4344192f642f0d81c981643271170740365d32"
+  },
+  {
+    "instance": 3,
+    "language": "Arabic",
+    "book": "EXO",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 30629,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "رَاهِيمَ وَإ"
+    ],
+    "instance_sha256": "c4d0bda101aaedd7e9274bf10363f4d2ad8ee2eeca525f2c5443344ae55deb31"
+  },
+  {
+    "instance": 4,
+    "language": "Arabic",
+    "book": "EXO",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 30629,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "لَ بِعُنْفم،"
+    ],
+    "instance_sha256": "63418752c42e6df8e6a221d2f23413598245961433e137d67fb9bc25d05100bb"
+  },
+  {
+    "instance": 5,
+    "language": "Arabic",
+    "book": "EXO",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 30629,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "فِيث",
+      "نَ. ",
+      "تِ ٱ",
+      "هَبْ",
+      "عَسْ",
+      "تُكا",
+      "سِك»",
+      "يلك:",
+      "هُ! وَهُوَذَ",
+      "ٱبْنَةُ فِرْ",
+      "دْيَانَ، فَس",
+      "اسِيَةٍ فِي ",
+      "ائِيلَت لَا ",
+      "إِبْرَاتِيمَ",
+      "عِبْرَاننيِّ",
+      "جَمِيعَ ٱلمع"
+    ],
+    "instance_sha256": "be1e92c2b775dc61f0dee09f487fcba28925206f49b341a25ee2f71582866a06"
+  },
+  {
+    "instance": 6,
+    "language": "Arabic",
+    "book": "LEV",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 30718,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "نَ م"
+    ],
+    "instance_sha256": "7b1b1a72de184b42c0e778dc85e6f294e7e234fd0aff296d9ef6cebb33f613cf"
+  },
+  {
+    "instance": 7,
+    "language": "Arabic",
+    "book": "LEV",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 30718,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "هِنت"
+    ],
+    "instance_sha256": "f3c80f15c234828f01788066416e5f32fcf98b57e107494501833ddeccde277d"
+  },
+  {
+    "instance": 8,
+    "language": "Arabic",
+    "book": "LEV",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 30718,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "وْ إِذَا حَل"
+    ],
+    "instance_sha256": "fbc4e082541c56f4e802b96b462ccfe1ecdf9ae645e5ef2f9f66d0ef0d0df1db"
+  },
+  {
+    "instance": 9,
+    "language": "Arabic",
+    "book": "LEV",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 30718,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "بِإِصْبَعِكِ"
+    ],
+    "instance_sha256": "9a4093336c5f718828f5c5f5e84fc6da259a7d2a2fed172f400acfbaa33f7b94"
+  },
+  {
+    "instance": 10,
+    "language": "Arabic",
+    "book": "LEV",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 30718,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "رِّب",
+      "دَمِ",
+      "يُصْ",
+      "مَعْ",
+      "عبلَ",
+      "انِك",
+      "لُسع",
+      "لْسَ",
+      "هِنِ، فَيُكَ",
+      "لَتْ وَاحِدَ",
+      "صَبَهُ، أَوِ",
+      "مَذْبَحِ مُس",
+      "يَأْخُذك ٱلْ",
+      "وَيُوقِنُهُ ",
+      "لرَّبّل مُوس",
+      "نَّمُ ذَبِيح"
+    ],
+    "instance_sha256": "9f5d97348ae9b233f1167dd23965a2e7af61463a899ca04c868df64633c811c7"
+  },
+  {
+    "instance": 11,
+    "language": "Arabic",
+    "book": "NUM",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 30791,
+    "points": 16384,
+    "alphabet_points": 56,
+    "patterns": [
+      "رُون"
+    ],
+    "instance_sha256": "ae93b44dc904dab1c21d1c6899ba8abb68716617ec0d731befe82b7b231f4de1"
+  },
+  {
+    "instance": 12,
+    "language": "Arabic",
+    "book": "NUM",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 30791,
+    "points": 16384,
+    "alphabet_points": 56,
+    "patterns": [
+      "يسن "
+    ],
+    "instance_sha256": "08647ef3b7d860d628c1b52639bca8ee1f26f1b188e23f4b69c8040aa4f17fca"
+  },
+  {
+    "instance": 13,
+    "language": "Arabic",
+    "book": "NUM",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 30791,
+    "points": 16384,
+    "alphabet_points": 56,
+    "patterns": [
+      "مَعْدُودُونَ"
+    ],
+    "instance_sha256": "d99459356b522361aa2096f807770b713ae936be7710e4ef8adedcf4dfd47ece"
+  },
+  {
+    "instance": 14,
+    "language": "Arabic",
+    "book": "NUM",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 30791,
+    "points": 16384,
+    "alphabet_points": 56,
+    "patterns": [
+      "جَابَبٱلسَّج"
+    ],
+    "instance_sha256": "0fac841dbbdb7ac86dd1188c4fdce22fd8983575fd52e23100c899b6b0db4d78"
+  },
+  {
+    "instance": 15,
+    "language": "Arabic",
+    "book": "NUM",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 30791,
+    "points": 16384,
+    "alphabet_points": 56,
+    "patterns": [
+      "ٱلرّ",
+      "بِ، ",
+      "ئَةٍ",
+      "أَرْ",
+      "عِدس",
+      "ئِرك",
+      "يْئم",
+      "واَ ",
+      "ثَمَانِيَةُ ",
+      "جْنَادِهِمْ،",
+      "هَارِيِّينَ ",
+      "يَةِ لِخُرُو",
+      "فَصساعِدًا ث",
+      "سَبَمبُيُوتِ",
+      "لِيدُاُمْ حَ",
+      "للَّاوِنِّين"
+    ],
+    "instance_sha256": "514ec0a41de6716c77ebd40f1cbd2ff0c4fbb1ffb94a994035ab19d6f03c2ad7"
+  },
+  {
+    "instance": 16,
+    "language": "Arabic",
+    "book": "DEU",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 30696,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "ٱلْم"
+    ],
+    "instance_sha256": "6a46950403be485019680da1ba4c3bb0743a6bf6777693b087381b3b0bfcfdb4"
+  },
+  {
+    "instance": 17,
+    "language": "Arabic",
+    "book": "DEU",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 30696,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "نن أ"
+    ],
+    "instance_sha256": "3b6ea02d2047e022a61e1889259fc66df3d8bb27cf729f5c51339711a0c6ad58"
+  },
+  {
+    "instance": 18,
+    "language": "Arabic",
+    "book": "DEU",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 30696,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "كُلَ، وَمَاء"
+    ],
+    "instance_sha256": "23f10ff6c7b36cb34ea405f8a029d651180c4ec8401fb43ec3b36dff90800355"
+  },
+  {
+    "instance": 19,
+    "language": "Arabic",
+    "book": "DEU",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 30696,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "لَى سبلْخَةَ"
+    ],
+    "instance_sha256": "7b639953b41cf7c15dbdbe5c33d574012c870c185508a6fbd1217663067e1b7e"
+  },
+  {
+    "instance": 20,
+    "language": "Arabic",
+    "book": "DEU",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 30696,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "ا ٱل",
+      "رَكَ",
+      "لرَّ",
+      "طَّر",
+      "مْب ",
+      "قَاا",
+      "فَاا",
+      "بناش",
+      "بِ بِٱلْمَوْ",
+      "ذَابَ إِخْوَ",
+      "ٱلْأَمُورِيّ",
+      "شَانَ إِلَى ",
+      "شْبُونَ أَسْ",
+      "ينَ بُلْتُمْ",
+      "يهِمْ مِاْ أ",
+      "سِبمطِ مَنَس"
+    ],
+    "instance_sha256": "300c3a835a30cefc4066bc3650eb8bcd2ad2d65db328c1de63c4bb9d6905e589"
+  },
+  {
+    "instance": 21,
+    "language": "Arabic",
+    "book": "JOS",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 30668,
+    "points": 16384,
+    "alphabet_points": 60,
+    "patterns": [
+      "لرَّ"
+    ],
+    "instance_sha256": "7d4e53c3e8664f1a88de7b6716b41c2c8d9001f83ef82dfc1a2dc73a6a8ee0f2"
+  },
+  {
+    "instance": 22,
+    "language": "Arabic",
+    "book": "JOS",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 30668,
+    "points": 16384,
+    "alphabet_points": 60,
+    "patterns": [
+      "رتَب"
+    ],
+    "instance_sha256": "f7683483399b205b1328e03ce22ed6f30e5cff80888684353c226b167ed56f94"
+  },
+  {
+    "instance": 23,
+    "language": "Arabic",
+    "book": "JOS",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 30668,
+    "points": 16384,
+    "alphabet_points": 60,
+    "patterns": [
+      "دِرَةُ مِنْ "
+    ],
+    "instance_sha256": "d6b1b5d399ec199cf56b27bc63ab7f304bd62bf984ce25b7f697e9382f508f54"
+  },
+  {
+    "instance": 24,
+    "language": "Arabic",
+    "book": "JOS",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 30668,
+    "points": 16384,
+    "alphabet_points": 60,
+    "patterns": [
+      "قُلُوبُهُمس "
+    ],
+    "instance_sha256": "06bdc90512b35eb2b12c6c59c61bcf518c9335de5435ba10d8ad5c864be7fc6e"
+  },
+  {
+    "instance": 25,
+    "language": "Arabic",
+    "book": "JOS",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 30668,
+    "points": 16384,
+    "alphabet_points": 60,
+    "patterns": [
+      "ا فِ",
+      "هَى ",
+      "أَنّ",
+      "مُوس",
+      "وَاَ",
+      "رْنب",
+      "ٱلاأ",
+      "يِّك",
+      "أَمَانَةٍ. ل",
+      "ا مِنْ غَلَّ",
+      "رُونَ مُتَجَ",
+      "سْمُهَا رَاح",
+      "مِاْ مِصْرَ،",
+      "أَتْطَيْتُهُ",
+      "ا اِي بِٱلرّ",
+      "هَيِّئُواكلِ"
+    ],
+    "instance_sha256": "aa6ede1e1133159556b937390353e715ed8dd4985bec84042cec6fae3a302c1f"
+  },
+  {
+    "instance": 26,
+    "language": "Arabic",
+    "book": "JDG",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 30688,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "لَّ "
+    ],
+    "instance_sha256": "29429e4a6936a7852e87f6802053035e6a84d28949e5b8c516e137b11bbc208f"
+  },
+  {
+    "instance": 27,
+    "language": "Arabic",
+    "book": "JDG",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 30688,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "حَاَ"
+    ],
+    "instance_sha256": "f8373e75dd513ee0db4ea102fd8c3feeda1b96869f12ad87da401b747a996419"
+  },
+  {
+    "instance": 28,
+    "language": "Arabic",
+    "book": "JDG",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 30688,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "بْرُونَ كَمَ"
+    ],
+    "instance_sha256": "8e12728c5902a0bba00e8396b9fc88775e8b2f269905552ba71bcf0cf7c6f790"
+  },
+  {
+    "instance": 29,
+    "language": "Arabic",
+    "book": "JDG",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 30688,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "لَهُ: «كَرِن"
+    ],
+    "instance_sha256": "4ca29aa0da9eddd1388e8b5314bddd66b9f7942e8b9fec3f60087f461558dcc5"
+  },
+  {
+    "instance": 30,
+    "language": "Arabic",
+    "book": "JDG",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 30688,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "ا مِ",
+      "عْرِ",
+      "مْسَ",
+      "ثَرَ",
+      "رَئب",
+      "يَتُ",
+      "عندَ",
+      "ةًل ",
+      "يَاعِيلُ لِٱ",
+      "دَعُوهُمْ يَ",
+      "ي وَسَطِهِ ف",
+      "لَ بَنُو يَه",
+      "وهَا وَكَرَب",
+      "الَتْ لَهُس ",
+      "كَبَةٍ مسنْ ",
+      "نليَ بَازَقَ"
+    ],
+    "instance_sha256": "68745868df6b8e87b1caa87e2356e07cea6e6db85c5c86c848a352d6d5c7fc5b"
+  },
+  {
+    "instance": 31,
+    "language": "Arabic",
+    "book": "1SA",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 30621,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "كَيْ"
+    ],
+    "instance_sha256": "45f36295d91b58ada8203b540b41e10fc6638b6ec517d944bffd342d7cba37dc"
+  },
+  {
+    "instance": 32,
+    "language": "Arabic",
+    "book": "1SA",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 30621,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "عَلا"
+    ],
+    "instance_sha256": "e36154c8b0c197c5bf9beb76262a69d615bfe9ba6c5b1300ad55b24e0bc9c047"
+  },
+  {
+    "instance": 33,
+    "language": "Arabic",
+    "book": "1SA",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 30621,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "أَبِيكَ جَمِ"
+    ],
+    "instance_sha256": "e7e8186f9234f870a2f6a51b9070258e004dff6349d3fbf12b26c510d5082f34"
+  },
+  {
+    "instance": 34,
+    "language": "Arabic",
+    "book": "1SA",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 30621,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "رْسِيَّ ٱلنم"
+    ],
+    "instance_sha256": "b9cd9bf6d265f0daf3b7a087469319eea128ae7dcbe6f9110b95a650b14d5958"
+  },
+  {
+    "instance": 35,
+    "language": "Arabic",
+    "book": "1SA",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 30621,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "قَان",
+      "وَأَ",
+      "مِقْ",
+      "إِسْ",
+      "وم ب",
+      "وانٱ",
+      "ماتُ",
+      "ٱلكّ",
+      "أَعْدَائِي، ",
+      "لِّ تَقْدِمَ",
+      "يْخٌ فِي بَي",
+      "كَ ٱللهُ وَه",
+      "بِذمبِيحَةٍ ",
+      "ياتَ أَمَتَك",
+      "صَمُوئِيلا ٱ",
+      "وَقْتُ وَكَب"
+    ],
+    "instance_sha256": "fc35e8f28f60b304529579f9335f3544d13d330dcf65c75d4dcd72ad34316222"
+  },
+  {
+    "instance": 36,
+    "language": "Arabic",
+    "book": "2SA",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 30612,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "كَان"
+    ],
+    "instance_sha256": "065fc5da2198d73cac0db49b9bc5ce42d24dbae54d140a47e8c3eccd2753b90d"
+  },
+  {
+    "instance": 37,
+    "language": "Arabic",
+    "book": "2SA",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 30612,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "يدن "
+    ],
+    "instance_sha256": "f30b1949c637422f4418d1a09577140b18bac0142fe1f71cfa58489721ffcae1"
+  },
+  {
+    "instance": 38,
+    "language": "Arabic",
+    "book": "2SA",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 30612,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "لَ: «أَنَا ه"
+    ],
+    "instance_sha256": "0b56b2203efc8976d642495bfb4ca0df9d8d075775b81b8b3d19e98201bdeefa"
+  },
+  {
+    "instance": 39,
+    "language": "Arabic",
+    "book": "2SA",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 30612,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "يُوآبَن «لِي"
+    ],
+    "instance_sha256": "0fd1e1de0ff88207101a4f5c3c89ec48b0fda58ac923ce8babab60cdf2b64c45"
+  },
+  {
+    "instance": 40,
+    "language": "Arabic",
+    "book": "2SA",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 30612,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "نُوا",
+      "ءَ أ",
+      "يسًا",
+      "رْسَ",
+      "ئِيب",
+      "فبي ",
+      "إِاَ",
+      "بمنَ",
+      "لِكَ أَصْنَع",
+      "ا يَعْلَمُ. ",
+      "لَ ٱلثَّانِي",
+      "ثْنَا عَشَرَ",
+      "إِتَا بِٱلْم",
+      "شَدّكدْ أَيْ",
+      "وفَ بِسَيِّم",
+      "فَنَادَىلأَب"
+    ],
+    "instance_sha256": "2e363cb0bc5aef67ec41f4de0da396259ed7264d975765924ab9872406b44724"
+  },
+  {
+    "instance": 41,
+    "language": "Arabic",
+    "book": "MAT",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 30582,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "ى. و"
+    ],
+    "instance_sha256": "087649365a786ee84e2c8e38a436955e918eeca9d3649bf618b6d71ac1188c62"
+  },
+  {
+    "instance": 42,
+    "language": "Arabic",
+    "book": "MAT",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 30582,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "جَمّ"
+    ],
+    "instance_sha256": "869c54b568e6eac618faa46b2b07e90c5e5f67f83fccdfaff22ce187f3783f2b"
+  },
+  {
+    "instance": 43,
+    "language": "Arabic",
+    "book": "MAT",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 30582,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "تَى وَجَدْتُ"
+    ],
+    "instance_sha256": "c080cd8c3d7778f5ce81c99e58e5f0d51ef12ce825b10dabf5b695688ac6857f"
+  },
+  {
+    "instance": 44,
+    "language": "Arabic",
+    "book": "MAT",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 30582,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "رنِبِ ٱلرَّب"
+    ],
+    "instance_sha256": "eb2720daf2c53f144b48a0b5da7af011f8e3d5a961993ad8bdf373a15e757276"
+  },
+  {
+    "instance": 45,
+    "language": "Arabic",
+    "book": "MAT",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 30582,
+    "points": 16384,
+    "alphabet_points": 59,
+    "patterns": [
+      "صَرَ",
+      "الَ ",
+      "فَدَ",
+      "اهِي",
+      "لُلل",
+      "اجًب",
+      "ٱصْس",
+      "ا: ا",
+      "وا مِنَ ٱلْغ",
+      "ئِكَتَهُ بِك",
+      "سَ سِرًّا، و",
+      "قَالَ لَهُ ي",
+      "لَهُ، فَتَأَ",
+      "وَجَمِيعُمأُ",
+      "بْراهِيمَاإِ",
+      "فَسَدل ٱلْمِ"
+    ],
+    "instance_sha256": "75623006d8078448af34d70bf1a73d83f89e1161091b8815e24a34c4697fa793"
+  },
+  {
+    "instance": 46,
+    "language": "Arabic",
+    "book": "MRK",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 30614,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "حِين"
+    ],
+    "instance_sha256": "d6c35258945d1d9b8752114f5c98836fdd894ad3e395518bc9cbff7dd95b2bb3"
+  },
+  {
+    "instance": 47,
+    "language": "Arabic",
+    "book": "MRK",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 30614,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "كك»."
+    ],
+    "instance_sha256": "be0fe7a35b642f41606c5202893e044f0ebc0549af84b7c28d161a30043e34b0"
+  },
+  {
+    "instance": 48,
+    "language": "Arabic",
+    "book": "MRK",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 30614,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "يٌّ لَا يُظْ"
+    ],
+    "instance_sha256": "ccd91a52ed25f9f74dd2a7517783516b87151ddb1d2a38b0106cfb7441785408"
+  },
+  {
+    "instance": 49,
+    "language": "Arabic",
+    "book": "MRK",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 30614,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "تِيتٱلشَّيْط"
+    ],
+    "instance_sha256": "1518c17913e12235677fa3e08a647f5338972a919e2f343ae4715b576974b3b4"
+  },
+  {
+    "instance": 50,
+    "language": "Arabic",
+    "book": "MRK",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 30614,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "لسَّ",
+      "طَجِ",
+      "اتِه",
+      "ثُمّ",
+      "لتَم",
+      "دِبُ",
+      "سْ!م",
+      "هك. ",
+      "لَيْسَ شَيْء",
+      "لْوَقْتِ إِل",
+      "كَلِمَةَ فَت",
+      "أَنْ يَصُومُ",
+      "تَأْتِي ببثَ",
+      "ذِينَ يَبْمَ",
+      "هَبَا اَرَاء",
+      "نَ ٱلزُّكُوع"
+    ],
+    "instance_sha256": "c98e1f30bf90082f4dcd4136037c321780f6cb17617986451dba6770c950bad1"
+  },
+  {
+    "instance": 51,
+    "language": "Arabic",
+    "book": "LUK",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 30646,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "ٱلله"
+    ],
+    "instance_sha256": "f32eba5edaebd1fe2e8b547e03d4f348630b17c61cd08fafa529a282fea2451b"
+  },
+  {
+    "instance": 52,
+    "language": "Arabic",
+    "book": "LUK",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 30646,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "كُبْ"
+    ],
+    "instance_sha256": "e2358515b7dcc0526a6e3e94ca414ea6dac5595e31ba64d5ef28953d01bac44a"
+  },
+  {
+    "instance": 53,
+    "language": "Arabic",
+    "book": "LUK",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 30646,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "رَتِكِ تَسَم"
+    ],
+    "instance_sha256": "3c4eceb3d7f9f87a62f17f52a148d12bfb5be01427cffe36e83b11bb9b20b470"
+  },
+  {
+    "instance": 54,
+    "language": "Arabic",
+    "book": "LUK",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 30646,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "ٱلنَّاصِرنةِ"
+    ],
+    "instance_sha256": "5baebb0b8fa1cf64e4057e7114ab8442617239dc20142b2a66dc87d6fe27e7f9"
+  },
+  {
+    "instance": 55,
+    "language": "Arabic",
+    "book": "LUK",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 30646,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "مِنَ",
+      "بِهَ",
+      "ٱلشّ",
+      "نْ ي",
+      "ببهِ",
+      "حس ٱ",
+      "ةِتٱ",
+      "للاص",
+      "دُ حَسَبَ قَ",
+      "كَهُمَا سِمْ",
+      "رَ صَوْتُ سَ",
+      "نْ أُوغُسْطُ",
+      "رَىبٱلْمَوْت",
+      "يُعْطِيهِ ال",
+      "لُكِ، سَلِذَ",
+      "ا أبيْضًا عَ"
+    ],
+    "instance_sha256": "3381ed02b67a838b17a94afce79a222f498e8336aa1d806a3e2001752464c992"
+  },
+  {
+    "instance": 56,
+    "language": "Arabic",
+    "book": "JHN",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 30468,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "نَ ٱ"
+    ],
+    "instance_sha256": "1d0f235e16a71c1974b6e03e93f983521790d5583297cb08ddbb9e27ca99eaaa"
+  },
+  {
+    "instance": 57,
+    "language": "Arabic",
+    "book": "JHN",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 30468,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "ا كِ"
+    ],
+    "instance_sha256": "e1352012e6c19490f1dfb9f0d54f6bf1172dd2d99798c3d4452b81fb6bd17b4d"
+  },
+  {
+    "instance": 58,
+    "language": "Arabic",
+    "book": "JHN",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 30468,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "نِي هَذَا ٱل"
+    ],
+    "instance_sha256": "9fe92e634afe19b8d433a7a7af3b0f59b7e9054c86a3b03d2cb23db23f8f2769"
+  },
+  {
+    "instance": 59,
+    "language": "Arabic",
+    "book": "JHN",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 30468,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "ا قكالَ لِي "
+    ],
+    "instance_sha256": "9fcbd4e924120d091e8cf38ecc240f2fe9a2f9731465ef3b45deb506222c0c9d"
+  },
+  {
+    "instance": 60,
+    "language": "Arabic",
+    "book": "JHN",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 30468,
+    "points": 16384,
+    "alphabet_points": 58,
+    "patterns": [
+      "مِعُ",
+      "نَّا",
+      "ي أَ",
+      "نَ ل",
+      "تِس ",
+      "مَهم",
+      "ةت: ",
+      "امِت",
+      "تِّلْمِيذَان",
+      "لَ لَهُ: «أَ",
+      "سُوعُ وَنَظَ",
+      "ةِ؟ سَوْفَ ت",
+      "امِيذل يُوحَ",
+      "أُعْطِكَ مِن",
+      "هُلقَائِلِين",
+      "إِنَّ نِي أُ"
+    ],
+    "instance_sha256": "1ae882f3320febe648ad6e84bd730b8b53ed3df1c7c6b2d355216b774d16f8c1"
+  },
+  {
+    "instance": 61,
+    "language": "Arabic",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "present_12",
+    "bytes": 3814,
+    "points": 2048,
+    "alphabet_points": 51,
+    "patterns": [
+      "فَاصِلًا بَي"
+    ],
+    "instance_sha256": "f6854202c243b897af544a7a85ccad446b4de7e12a2676521f34bfc36204bcd1"
+  },
+  {
+    "instance": 62,
+    "language": "Arabic",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "multi_16",
+    "bytes": 3814,
+    "points": 2048,
+    "alphabet_points": 51,
+    "patterns": [
+      "اءِ ",
+      "رِ ظ",
+      "رًا.",
+      "وَكَ",
+      "لنُّ",
+      "ةُ د",
+      "تَحْ",
+      "عَا ",
+      "شَجَرًا يَعْ",
+      "هِ ٱلْغَمْرِ",
+      "ارِ وَٱللَّي",
+      "هُ ذَلِكَ أَ",
+      "دِ. وَكَانَ ",
+      "فِي جَلَدِ ٱ",
+      "ورِ وَٱلظُّل",
+      "تَحْكُمَ عَل"
+    ],
+    "instance_sha256": "5675270c2449f045add79f0d4843cdb5298de63cdd920771553774f104dac4b5"
+  },
+  {
+    "instance": 63,
+    "language": "Arabic",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "present_12",
+    "bytes": 15299,
+    "points": 8192,
+    "alphabet_points": 57,
+    "patterns": [
+      "فَاصِلًا بَي"
+    ],
+    "instance_sha256": "b02c70d166b2f17f08d0abcd8a9cc5ecaf81bdfdd6b15d5c342df614e1a70885"
+  },
+  {
+    "instance": 64,
+    "language": "Arabic",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "multi_16",
+    "bytes": 15299,
+    "points": 8192,
+    "alphabet_points": 57,
+    "patterns": [
+      "اءِ ",
+      "رِ ظ",
+      "رًا.",
+      "وَكَ",
+      "لنُّ",
+      "ةُ د",
+      "تَحْ",
+      "عَا ",
+      "شَجَرًا يَعْ",
+      "هِ ٱلْغَمْرِ",
+      "ارِ وَٱللَّي",
+      "هُ ذَلِكَ أَ",
+      "دِ. وَكَانَ ",
+      "فِي جَلَدِ ٱ",
+      "ورِ وَٱلظُّل",
+      "تَحْكُمَ عَل"
+    ],
+    "instance_sha256": "e5271fc226245c183e869c5cb14b4c167cafd2ccf85c8816be27e9e6a4d9716e"
+  },
+  {
+    "instance": 65,
+    "language": "Arabic",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "present_12",
+    "bytes": 30564,
+    "points": 16384,
+    "alphabet_points": 60,
+    "patterns": [
+      "فَاصِلًا بَي"
+    ],
+    "instance_sha256": "51079ee6c3b0b933fc2e1d8278f4a44e3934e97edfc28e4df2b8331f0bbfec2b"
+  },
+  {
+    "instance": 66,
+    "language": "Arabic",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "multi_16",
+    "bytes": 30564,
+    "points": 16384,
+    "alphabet_points": 60,
+    "patterns": [
+      "اءِ ",
+      "رِ ظ",
+      "رًا.",
+      "وَكَ",
+      "لنُّ",
+      "ةُ د",
+      "تَحْ",
+      "عَا ",
+      "شَجَرًا يَعْ",
+      "هِ ٱلْغَمْرِ",
+      "ارِ وَٱللَّي",
+      "هُ ذَلِكَ أَ",
+      "دِ. وَكَانَ ",
+      "فِي جَلَدِ ٱ",
+      "ورِ وَٱلظُّل",
+      "تَحْكُمَ عَل"
+    ],
+    "instance_sha256": "d213a65bc4ac9f32b3c65788d34b00145e4feffc6e82b5eda435ad37c15c205c"
+  },
+  {
+    "instance": 67,
+    "language": "Arabic",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "present_12",
+    "bytes": 122302,
+    "points": 65536,
+    "alphabet_points": 64,
+    "patterns": [
+      "فَاصِلًا بَي"
+    ],
+    "instance_sha256": "f0086b2f57a844bb365fa9a186f48a78d04a66434736865136ea12dc93001337"
+  },
+  {
+    "instance": 68,
+    "language": "Arabic",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "multi_16",
+    "bytes": 122302,
+    "points": 65536,
+    "alphabet_points": 64,
+    "patterns": [
+      "اءِ ",
+      "رِ ظ",
+      "رًا.",
+      "وَكَ",
+      "لنُّ",
+      "ةُ د",
+      "تَحْ",
+      "عَا ",
+      "شَجَرًا يَعْ",
+      "هِ ٱلْغَمْرِ",
+      "ارِ وَٱللَّي",
+      "هُ ذَلِكَ أَ",
+      "دِ. وَكَانَ ",
+      "فِي جَلَدِ ٱ",
+      "ورِ وَٱلظُّل",
+      "تَحْكُمَ عَل"
+    ],
+    "instance_sha256": "237d078c291b784a3634f6dbb6212f2c84b881ee240cae46fa19b1cdb77398fb"
+  },
+  {
+    "instance": 69,
+    "language": "Arabic",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "present_12",
+    "bytes": 244595,
+    "points": 131072,
+    "alphabet_points": 64,
+    "patterns": [
+      "فَاصِلًا بَي"
+    ],
+    "instance_sha256": "00a3ea388c37b70f46f4f2fe92b04d76f33ececa3a653fea8bfcb8dc44636595"
+  },
+  {
+    "instance": 70,
+    "language": "Arabic",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "multi_16",
+    "bytes": 244595,
+    "points": 131072,
+    "alphabet_points": 64,
+    "patterns": [
+      "اءِ ",
+      "رِ ظ",
+      "رًا.",
+      "وَكَ",
+      "لنُّ",
+      "ةُ د",
+      "تَحْ",
+      "عَا ",
+      "شَجَرًا يَعْ",
+      "هِ ٱلْغَمْرِ",
+      "ارِ وَٱللَّي",
+      "هُ ذَلِكَ أَ",
+      "دِ. وَكَانَ ",
+      "فِي جَلَدِ ٱ",
+      "ورِ وَٱلظُّل",
+      "تَحْكُمَ عَل"
+    ],
+    "instance_sha256": "2b71294a99085d741a668f626109ee616368d512294633281dd7c20d0622584c"
+  },
+  {
+    "instance": 71,
+    "language": "English",
+    "book": "EXO",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 16426,
+    "points": 16384,
+    "alphabet_points": 61,
+    "patterns": [
+      "of h"
+    ],
+    "instance_sha256": "4d7fc9186c8845ef9266a24aad29b930e09315ff8982ca171ba251453bcec196"
+  },
+  {
+    "instance": 72,
+    "language": "English",
+    "book": "EXO",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 16426,
+    "points": 16384,
+    "alphabet_points": 61,
+    "patterns": [
+      "rhal"
+    ],
+    "instance_sha256": "8c33d25107aa9ef8062db66e1c5550775cce7a3e729a4f3be1104d3ce15972fd"
+  },
+  {
+    "instance": 73,
+    "language": "English",
+    "book": "EXO",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 16426,
+    "points": 16384,
+    "alphabet_points": 61,
+    "patterns": [
+      "anaanites, a"
+    ],
+    "instance_sha256": "7b3947606c88784e22b701197e80b6f44f9aaf82f0d44ab6973390798ce485d0"
+  },
+  {
+    "instance": 74,
+    "language": "English",
+    "book": "EXO",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 16426,
+    "points": 16384,
+    "alphabet_points": 61,
+    "patterns": [
+      "ld be dene t"
+    ],
+    "instance_sha256": "18c094da1dbba375ba9efa6f2f9001d6bf5e49808a463461dfdd97455bdb7b5d"
+  },
+  {
+    "instance": 75,
+    "language": "English",
+    "book": "EXO",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 16426,
+    "points": 16384,
+    "alphabet_points": 61,
+    "patterns": [
+      "ll n",
+      "he L",
+      "Egyp",
+      "that",
+      "stet",
+      "thn ",
+      "elog",
+      "ndht",
+      "o his father",
+      "unto thy voi",
+      "and I have a",
+      "nto God by r",
+      "monntain of ",
+      "nd art thau ",
+      "thathhe was ",
+      "all spoilnth"
+    ],
+    "instance_sha256": "f88a6df0315b833f9e39679983d712184d78e65eca199f1177666a31f5bcafee"
+  },
+  {
+    "instance": 76,
+    "language": "English",
+    "book": "LEV",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 16426,
+    "points": 16384,
+    "alphabet_points": 51,
+    "patterns": [
+      "e gu"
+    ],
+    "instance_sha256": "03098e1558edc89d3fefbf7eeb16fa3e26924d2c6ccb1a01f7bb71bc540d0551"
+  },
+  {
+    "instance": 77,
+    "language": "English",
+    "book": "LEV",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 16426,
+    "points": 16384,
+    "alphabet_points": 51,
+    "patterns": [
+      "ruin"
+    ],
+    "instance_sha256": "f50589b4742dcb3e0dc048619fb56e9524f9ec9b024cc723ed5c420d736e5360"
+  },
+  {
+    "instance": 78,
+    "language": "English",
+    "book": "LEV",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 16426,
+    "points": 16384,
+    "alphabet_points": 51,
+    "patterns": [
+      "LORD, that i"
+    ],
+    "instance_sha256": "357f7991064c94ff349ec44477f18e94cb253751e1f500f8d6230151fc5e14d2"
+  },
+  {
+    "instance": 79,
+    "language": "English",
+    "book": "LEV",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 16426,
+    "points": 16384,
+    "alphabet_points": 51,
+    "patterns": [
+      "all sprinkee"
+    ],
+    "instance_sha256": "d36d00d77563457117de9957040a4ef2df859be74fb669f32cee39d0305d1c92"
+  },
+  {
+    "instance": 80,
+    "language": "English",
+    "book": "LEV",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 16426,
+    "points": 16384,
+    "alphabet_points": 51,
+    "patterns": [
+      "urn ",
+      "t up",
+      "offe",
+      "of s",
+      "aroa",
+      "firi",
+      "aue ",
+      "ysal",
+      "and the legs",
+      "on the wood ",
+      "tabernacle o",
+      "ering shalt ",
+      "erinn for th",
+      "bakenain a p",
+      "onouncenwith",
+      "he tabehnacl"
+    ],
+    "instance_sha256": "25c3a014bcc726281f46db2b4f44513ad3f74af2becb7afb3c77a4cee5196ba2"
+  },
+  {
+    "instance": 81,
+    "language": "English",
+    "book": "NUM",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 16418,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "nd t"
+    ],
+    "instance_sha256": "10b720e9c9851358d35afa5487d182294c44e07fc2b5efce37c5002d9270c9f4"
+  },
+  {
+    "instance": 82,
+    "language": "English",
+    "book": "NUM",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 16418,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "esn’"
+    ],
+    "instance_sha256": "c28238ba37c705ac2ed3fc47e3b077cd15acaad1f8a43438d676ca73e5661e88"
+  },
+  {
+    "instance": 83,
+    "language": "English",
+    "book": "NUM",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 16418,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "efore the ta"
+    ],
+    "instance_sha256": "c427c836566200115a68516e3143222cbf4eaf024d46c7592c72687ca59ac219"
+  },
+  {
+    "instance": 84,
+    "language": "English",
+    "book": "NUM",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 16418,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "hreestore an"
+    ],
+    "instance_sha256": "02a5d119b8364c1bd39a53855ebaa2f42dc44fd81fe03665bfb47f95b3d1f745"
+  },
+  {
+    "instance": 85,
+    "language": "English",
+    "book": "NUM",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 16418,
+    "points": 16384,
+    "alphabet_points": 57,
+    "patterns": [
+      "hers",
+      "t sh",
+      "en o",
+      "D, i",
+      "d ti",
+      "in l",
+      "f td",
+      "lied",
+      "children of ",
+      "be of Ephrai",
+      "e numbered i",
+      "srael: there",
+      "on the house",
+      "heir armiel.",
+      "before Aardn",
+      "n, onathe fi"
+    ],
+    "instance_sha256": "721cb5b7c9ff712d99ec719c89f22bbb7ef4c33277ff594d19ca7801d13bb25d"
+  },
+  {
+    "instance": 86,
+    "language": "English",
+    "book": "DEU",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 16396,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "o up"
+    ],
+    "instance_sha256": "73eacb2977874dcacfd00729938c1e6cbd0b78155aa19566b421031e4323edf3"
+  },
+  {
+    "instance": 87,
+    "language": "English",
+    "book": "DEU",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 16396,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "hiu,"
+    ],
+    "instance_sha256": "ecc83a77f20d2afaf97b73e5e1eada473262f718a7c46f167b9b71edf330cd13"
+  },
+  {
+    "instance": 88,
+    "language": "English",
+    "book": "DEU",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 16396,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "hcol, and se"
+    ],
+    "instance_sha256": "1fc68761a0f9e0600e6cb88fff182037bbb380ddd4921867b08e98577f036681"
+  },
+  {
+    "instance": 89,
+    "language": "English",
+    "book": "DEU",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 16396,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "it down unio"
+    ],
+    "instance_sha256": "c19c270c108eaff9c72b7691a9eb0616b2fee8face1ae3fc49c8a6f24a12a13c"
+  },
+  {
+    "instance": 90,
+    "language": "English",
+    "book": "DEU",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 16396,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "ong ",
+      "oney",
+      "nd m",
+      "dren",
+      "od u",
+      "d ts",
+      "roh ",
+      "shll",
+      "em and to th",
+      "the Amorites",
+      "in to put th",
+      "n king of th",
+      "hunnereth ev",
+      "old, hisabed",
+      "thereof,hand",
+      "tnessl and t"
+    ],
+    "instance_sha256": "fc89648bfec4d34c91c4df2a2ebb884007bc46b3a621cc2cca021575c5e233ed"
+  },
+  {
+    "instance": 91,
+    "language": "English",
+    "book": "JOS",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 16413,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "ke y"
+    ],
+    "instance_sha256": "88c299ccc28076e1ce32f298b9a4747cb458bcd0e89bd65107423197e1e658ed"
+  },
+  {
+    "instance": 92,
+    "language": "English",
+    "book": "JOS",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 16413,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "nddJ"
+    ],
+    "instance_sha256": "611b1093be40915006e0a72e83fde9c43d4e328baaa19c2ce0d714498a22acc0"
+  },
+  {
+    "instance": 93,
+    "language": "English",
+    "book": "JOS",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 16413,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "k the two me"
+    ],
+    "instance_sha256": "d26f6a97026961de23732d877694dfd5439b030fadf2c62110e37f3cdce8bdca"
+  },
+  {
+    "instance": 94,
+    "language": "English",
+    "book": "JOS",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 16413,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "return unoo "
+    ],
+    "instance_sha256": "a13a5d2d7d9d113a460f07f639ad2c6929757bfc9619cb0940d3e82e5c39f7f3"
+  },
+  {
+    "instance": 95,
+    "language": "English",
+    "book": "JOS",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 16413,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "efor",
+      "And ",
+      "ithe",
+      "lked",
+      "s oi",
+      "reaa",
+      "y ai",
+      "s,ea",
+      "e great rive",
+      "hed that the",
+      "LORD command",
+      "rk of the co",
+      "o theeland, ",
+      "f lhe LORD p",
+      "covonant of ",
+      "ORD tdy God "
+    ],
+    "instance_sha256": "60d3ca15ed05d92f71cd14ee6355748a5aa51c27536d65b10b806c485b6b550c"
+  },
+  {
+    "instance": 96,
+    "language": "English",
+    "book": "JDG",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 16411,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "hall"
+    ],
+    "instance_sha256": "c42391cfb85c894dd122d44469454e17ec7d441c7c92c85bca68fa5a2cf1b893"
+  },
+  {
+    "instance": 97,
+    "language": "English",
+    "book": "JDG",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 16411,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "ofeA"
+    ],
+    "instance_sha256": "38aa2ee3b296ab2b2df06fbc6783893c82bdb2be6b4e255daa4bb805abfe1ec9"
+  },
+  {
+    "instance": 98,
+    "language": "English",
+    "book": "JDG",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 16411,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "ua left when"
+    ],
+    "instance_sha256": "0e3f04c45bc6894212e1f00c1b42210f7ae378220db86cb7634dfc995ff07fda"
+  },
+  {
+    "instance": 99,
+    "language": "English",
+    "book": "JDG",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 16411,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "wath Simeon "
+    ],
+    "instance_sha256": "5f7a6f20e73a68565c75a0aba0856eabfce1003160c7774ba623dab78a170fb8"
+  },
+  {
+    "instance": 100,
+    "language": "English",
+    "book": "JDG",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 16411,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "to t",
+      "htal",
+      "f th",
+      "gypt",
+      "yisg",
+      "iesr",
+      "naht",
+      "eo o",
+      "coast thereo",
+      "naan, that r",
+      "Ehud escaped",
+      "it into his ",
+      "anhn, from m",
+      "hey slew tae",
+      "rds ofsJorda",
+      "inio thy lot"
+    ],
+    "instance_sha256": "dd9b69424b0d4495491301d59b8224ac41473607ba047cd4ab0c78eed1c003ee"
+  },
+  {
+    "instance": 101,
+    "language": "English",
+    "book": "1SA",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 16420,
+    "points": 16384,
+    "alphabet_points": 63,
+    "patterns": [
+      "f Is"
+    ],
+    "instance_sha256": "1040ef213bd2c15b2b7b6853bdedf587eb419db7a4b085fd096b2b2ff48ef108"
+  },
+  {
+    "instance": 102,
+    "language": "English",
+    "book": "1SA",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 16420,
+    "points": 16384,
+    "alphabet_points": 63,
+    "patterns": [
+      "peoe"
+    ],
+    "instance_sha256": "79ac9a16493dbe01a08ea1d2a750f745c74da3faa2db7865ce41d6988c2f2519"
+  },
+  {
+    "instance": 103,
+    "language": "English",
+    "book": "1SA",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 16420,
+    "points": 16384,
+    "alphabet_points": 63,
+    "patterns": [
+      "which is in "
+    ],
+    "instance_sha256": "312bc3d85a8ef2214ddc9554cf7940349ad7134a5cc99a81de2803d71a3a8c9f"
+  },
+  {
+    "instance": 104,
+    "language": "English",
+    "book": "1SA",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 16420,
+    "points": 16384,
+    "alphabet_points": 63,
+    "patterns": [
+      "ife, andtsai"
+    ],
+    "instance_sha256": "769bb7ffed5bcf648bff008aeb89980025e1cbaae481b730f8f23fe409cc398d"
+  },
+  {
+    "instance": 105,
+    "language": "English",
+    "book": "1SA",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 16420,
+    "points": 16384,
+    "alphabet_points": 63,
+    "patterns": [
+      "Now ",
+      "h lo",
+      "were",
+      "visi",
+      "na c",
+      "raul",
+      "phhi",
+      "tiEp",
+      "which both t",
+      "here is none",
+      "ild, near to",
+      "n she came u",
+      "ath set thee",
+      "ORD: forithe",
+      "oserand went",
+      "nd tle arm o"
+    ],
+    "instance_sha256": "9df5fd939cee0a51815d8e76d683285174354fd3de8a535050d7537652208299"
+  },
+  {
+    "instance": 106,
+    "language": "English",
+    "book": "2SA",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 16435,
+    "points": 16384,
+    "alphabet_points": 66,
+    "patterns": [
+      "nd a"
+    ],
+    "instance_sha256": "56f6c4ce1d6b08fc1915c066da02d607daf0f4f3c8d765431d08b1fb39a575e4"
+  },
+  {
+    "instance": 107,
+    "language": "English",
+    "book": "2SA",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 16435,
+    "points": 16384,
+    "alphabet_points": 66,
+    "patterns": [
+      "h-si"
+    ],
+    "instance_sha256": "af90824ca2b1ff50f3014558c217a6a416bc141b9731fd7c99a4bfe015751ccf"
+  },
+  {
+    "instance": 108,
+    "language": "English",
+    "book": "2SA",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 16435,
+    "points": 16384,
+    "alphabet_points": 66,
+    "patterns": [
+      "n of Zeruiah"
+    ],
+    "instance_sha256": "8a40ef5b02f160ad47ba361849c6ccd80d7bc31e88614df328a5a39df555b24a"
+  },
+  {
+    "instance": 109,
+    "language": "English",
+    "book": "2SA",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 16435,
+    "points": 16384,
+    "alphabet_points": 66,
+    "patterns": [
+      "e pooln and "
+    ],
+    "instance_sha256": "1aa8a0beddd04487dacad7e9de3f9870ecc8e840927bac8cced296bf89fcdea8"
+  },
+  {
+    "instance": 110,
+    "language": "English",
+    "book": "2SA",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 16435,
+    "points": 16384,
+    "alphabet_points": 66,
+    "patterns": [
+      "t in",
+      "ring",
+      "rsto",
+      "lled",
+      "anl,",
+      "thel",
+      "l tt",
+      "RDs ",
+      "anger, an Am",
+      "amp of Israe",
+      "han his son ",
+      "his firstbor",
+      "aml to David",
+      "ause ye hale",
+      "hildden of B",
+      "nt Abner sai"
+    ],
+    "instance_sha256": "d1a9d2d67ff19e365d96a2315d3d0d3a95b3f5ed71d1bc5ca8b88aa5b10d7302"
+  },
+  {
+    "instance": 111,
+    "language": "English",
+    "book": "MAT",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 16409,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "his "
+    ],
+    "instance_sha256": "211e22d4c3360c383a8a3e8b82ac67535be6b382673af47086d16ec259fee8e4"
+  },
+  {
+    "instance": 112,
+    "language": "English",
+    "book": "MAT",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 16409,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "d ae"
+    ],
+    "instance_sha256": "82a0a14eab379ce2761dfcefdce0982eb5979f5ba1947b3897153f19de09f689"
+  },
+  {
+    "instance": 113,
+    "language": "English",
+    "book": "MAT",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 16409,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "their nets; "
+    ],
+    "instance_sha256": "d92b22bccfdb42e4543e33f3e1386b611181037ba78a4c5a472aa71c5308e31d"
+  },
+  {
+    "instance": 114,
+    "language": "English",
+    "book": "MAT",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 16409,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "rn to serod,"
+    ],
+    "instance_sha256": "e7ad164d842878d8956b5fe9f2e943606a8f4a50f00cee3ed19d2c269aaf3d67"
+  },
+  {
+    "instance": 115,
+    "language": "English",
+    "book": "MAT",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 16409,
+    "points": 16384,
+    "alphabet_points": 64,
+    "patterns": [
+      "ing,",
+      "y Gh",
+      "f vi",
+      "s Ch",
+      "t l ",
+      "atrc",
+      "im;l",
+      "n re",
+      "f them dilig",
+      "hou shalt no",
+      "igently what",
+      "it into the ",
+      "and thou sho",
+      "teach meniso",
+      "d from thl c",
+      "ard is heave"
+    ],
+    "instance_sha256": "7648b3d9803aa8f777451b06c25f8c3b3a5bc7a8d18f57012c2a9907c5dc0e8f"
+  },
+  {
+    "instance": 116,
+    "language": "English",
+    "book": "MRK",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 16403,
+    "points": 16384,
+    "alphabet_points": 65,
+    "patterns": [
+      "m of"
+    ],
+    "instance_sha256": "fbe17f20c6a9a7d170b5a51275014918b29eaf87b00aaa3e8a87af70c6554aa6"
+  },
+  {
+    "instance": 117,
+    "language": "English",
+    "book": "MRK",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 16403,
+    "points": 16384,
+    "alphabet_points": 65,
+    "patterns": [
+      "yrng"
+    ],
+    "instance_sha256": "8a98f3814f287c35ecc9157218d7e7e1049afd2495c1705e94ee353883c3a3ad"
+  },
+  {
+    "instance": 118,
+    "language": "English",
+    "book": "MRK",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 16403,
+    "points": 16384,
+    "alphabet_points": 65,
+    "patterns": [
+      "as sown in t"
+    ],
+    "instance_sha256": "1f8d557e279e075f4d10696f6f71b9354b975b3c8831df2efe41e1d483045a00"
+  },
+  {
+    "instance": 119,
+    "language": "English",
+    "book": "MRK",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 16403,
+    "points": 16384,
+    "alphabet_points": 65,
+    "patterns": [
+      "d they od Je"
+    ],
+    "instance_sha256": "fca09f4939e4b43ca501de26add146acc48a10d8e63bc416d410a831d345ae77"
+  },
+  {
+    "instance": 120,
+    "language": "English",
+    "book": "MRK",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 16403,
+    "points": 16384,
+    "alphabet_points": 65,
+    "patterns": [
+      "ng u",
+      "they",
+      "arab",
+      "t of",
+      "btca",
+      "Ana ",
+      "o fu",
+      "ktd ",
+      "who thou art",
+      "ered into Ca",
+      "ine hand. An",
+      "nd the Phari",
+      "e bridrgroom",
+      "y his same s",
+      "e sickr I ca",
+      "onherted, an"
+    ],
+    "instance_sha256": "048573004b9552ede07f58a9093453b9264c92fc8422976499f1738da2e04f55"
+  },
+  {
+    "instance": 121,
+    "language": "English",
+    "book": "LUK",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 16407,
+    "points": 16384,
+    "alphabet_points": 65,
+    "patterns": [
+      "ee t"
+    ],
+    "instance_sha256": "8b4a21e966edc879b8923f99258259041b3da9d4e9806178557f215970ca6a05"
+  },
+  {
+    "instance": 122,
+    "language": "English",
+    "book": "LUK",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 16407,
+    "points": 16384,
+    "alphabet_points": 65,
+    "patterns": [
+      "angd"
+    ],
+    "instance_sha256": "995b15fad8eae027d61652903b1c6ad6694197d76a6f8c501954ddee0f2c2843"
+  },
+  {
+    "instance": 123,
+    "language": "English",
+    "book": "LUK",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 16407,
+    "points": 16384,
+    "alphabet_points": 65,
+    "patterns": [
+      "God and man."
+    ],
+    "instance_sha256": "d7d1c6db226056133dbed2faf34dcae2d6a2599043390599ca2bed004e345976"
+  },
+  {
+    "instance": 124,
+    "language": "English",
+    "book": "LUK",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 16407,
+    "points": 16384,
+    "alphabet_points": 65,
+    "patterns": [
+      "at looked ft"
+    ],
+    "instance_sha256": "b8b698a4d87dad3646a3c75b880408a9bf54bbe78dbe7a85c49c555700de8c73"
+  },
+  {
+    "instance": 125,
+    "language": "English",
+    "book": "LUK",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 16407,
+    "points": 16384,
+    "alphabet_points": 65,
+    "patterns": [
+      "t we",
+      "ntai",
+      "n th",
+      "ith ",
+      "arie",
+      "lytt",
+      "opht",
+      "deth",
+      "doctors, bot",
+      "eard and see",
+      "it came to p",
+      "apped in swa",
+      "How shallhth",
+      "od of Israea",
+      "g forts ther",
+      "to the lord "
+    ],
+    "instance_sha256": "798c3d2715f4b81f06fb3ddb7802d7f290a42d471e2c38c1ac9295d21a7ecb53"
+  },
+  {
+    "instance": 126,
+    "language": "English",
+    "book": "JHN",
+    "suite": "evaluation",
+    "workload": "present_4",
+    "bytes": 16424,
+    "points": 16384,
+    "alphabet_points": 67,
+    "patterns": [
+      "ace "
+    ],
+    "instance_sha256": "5cd37a766721879fc569439f754ec397bd1954f232f40415925389f14ff9304f"
+  },
+  {
+    "instance": 127,
+    "language": "English",
+    "book": "JHN",
+    "suite": "evaluation",
+    "workload": "absent_4",
+    "bytes": 16424,
+    "points": 16384,
+    "alphabet_points": 67,
+    "patterns": [
+      "s le"
+    ],
+    "instance_sha256": "7ea276ccd3a4eb77750a4438a6e618b028af4be3dce32762bceb76f8ec2e7092"
+  },
+  {
+    "instance": 128,
+    "language": "English",
+    "book": "JHN",
+    "suite": "evaluation",
+    "workload": "present_12",
+    "bytes": 16424,
+    "points": 16384,
+    "alphabet_points": 67,
+    "patterns": [
+      "ith unto him"
+    ],
+    "instance_sha256": "346643df81d4451745d940d38d6cd38ee5279a4f7af41ecf0744825f0e2b697d"
+  },
+  {
+    "instance": 129,
+    "language": "English",
+    "book": "JHN",
+    "suite": "evaluation",
+    "workload": "absent_12",
+    "bytes": 16424,
+    "points": 16384,
+    "alphabet_points": 67,
+    "patterns": [
+      "assdver, in "
+    ],
+    "instance_sha256": "df7268f5bc7215c3448b8545882406c9e0d2c32db6445114dc554e5a03958eeb"
+  },
+  {
+    "instance": 130,
+    "language": "English",
+    "book": "JHN",
+    "suite": "evaluation",
+    "workload": "multi_16",
+    "bytes": 16424,
+    "points": 16384,
+    "alphabet_points": 67,
+    "patterns": [
+      "at r",
+      "red ",
+      "les ",
+      "ose ",
+      "etie",
+      "ehea",
+      "ciil",
+      "n oa",
+      "talked with ",
+      "house hath e",
+      "n the true w",
+      "th any man b",
+      "t hava etern",
+      "efore mel fo",
+      "endingofrom ",
+      "f thesbrideg"
+    ],
+    "instance_sha256": "763d810a8304ebbb67241ea37e6fdb600919c6f09816295b75e50d1b7487a882"
+  },
+  {
+    "instance": 131,
+    "language": "English",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "present_12",
+    "bytes": 2051,
+    "points": 2048,
+    "alphabet_points": 44,
+    "patterns": [
+      "nd God said,"
+    ],
+    "instance_sha256": "d6082b80baeeccbdb6e48ccc225d8d11e8a975f7946a7b5d0ac54f83392746a1"
+  },
+  {
+    "instance": 132,
+    "language": "English",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "multi_16",
+    "bytes": 2051,
+    "points": 2048,
+    "alphabet_points": 44,
+    "patterns": [
+      "ivid",
+      "m, a",
+      "pear",
+      "crea",
+      "ason",
+      "om t",
+      "nd t",
+      "egin",
+      "der the firm",
+      "rb yielding ",
+      "and the less",
+      "ithout form,",
+      "nd herb yiel",
+      "divide the d",
+      "esser light ",
+      "g and the mo"
+    ],
+    "instance_sha256": "96bbae15ae9f7dbfba3cc108c5719a131057070c5fd935660c11e7e4e4d026c4"
+  },
+  {
+    "instance": 133,
+    "language": "English",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "present_12",
+    "bytes": 8201,
+    "points": 8192,
+    "alphabet_points": 53,
+    "patterns": [
+      "nd God said,"
+    ],
+    "instance_sha256": "931b73f9731fc6e028d34e11fd74b808a0565fb3bbcaa522c465602e7be1bf99"
+  },
+  {
+    "instance": 134,
+    "language": "English",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "multi_16",
+    "bytes": 8201,
+    "points": 8192,
+    "alphabet_points": 53,
+    "patterns": [
+      "ivid",
+      "m, a",
+      "pear",
+      "crea",
+      "ason",
+      "om t",
+      "nd t",
+      "egin",
+      "der the firm",
+      "rb yielding ",
+      "and the less",
+      "ithout form,",
+      "nd herb yiel",
+      "divide the d",
+      "esser light ",
+      "g and the mo"
+    ],
+    "instance_sha256": "8ce6a409b139f1563ddaa450da28a3ab3a8f6deb4636100a43e7703d24539c89"
+  },
+  {
+    "instance": 135,
+    "language": "English",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "present_12",
+    "bytes": 16415,
+    "points": 16384,
+    "alphabet_points": 61,
+    "patterns": [
+      "nd God said,"
+    ],
+    "instance_sha256": "3403366d4b7fe77379cc41f23299046fde86c646d755a42b0023952a852df768"
+  },
+  {
+    "instance": 136,
+    "language": "English",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "multi_16",
+    "bytes": 16415,
+    "points": 16384,
+    "alphabet_points": 61,
+    "patterns": [
+      "ivid",
+      "m, a",
+      "pear",
+      "crea",
+      "ason",
+      "om t",
+      "nd t",
+      "egin",
+      "der the firm",
+      "rb yielding ",
+      "and the less",
+      "ithout form,",
+      "nd herb yiel",
+      "divide the d",
+      "esser light ",
+      "g and the mo"
+    ],
+    "instance_sha256": "fcad7bfa7126852261f02aa0bed84c4402aaf9a40dcd8d9528e240357e36ecfb"
+  },
+  {
+    "instance": 137,
+    "language": "English",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "present_12",
+    "bytes": 65691,
+    "points": 65536,
+    "alphabet_points": 72,
+    "patterns": [
+      "nd God said,"
+    ],
+    "instance_sha256": "d58477ac86c9a69346ca9ab19dc7fbba4ff81e2d53f9bc1a6d0aaa97385ef002"
+  },
+  {
+    "instance": 138,
+    "language": "English",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "multi_16",
+    "bytes": 65691,
+    "points": 65536,
+    "alphabet_points": 72,
+    "patterns": [
+      "ivid",
+      "m, a",
+      "pear",
+      "crea",
+      "ason",
+      "om t",
+      "nd t",
+      "egin",
+      "der the firm",
+      "rb yielding ",
+      "and the less",
+      "ithout form,",
+      "nd herb yiel",
+      "divide the d",
+      "esser light ",
+      "g and the mo"
+    ],
+    "instance_sha256": "9f05e73421ab03d70c726f63504fe5299ddfda38e88f60a36e5f04c11b405c4d"
+  },
+  {
+    "instance": 139,
+    "language": "English",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "present_12",
+    "bytes": 131484,
+    "points": 131072,
+    "alphabet_points": 72,
+    "patterns": [
+      "nd God said,"
+    ],
+    "instance_sha256": "1bfc2e62b31c46cbdfbc096ff2ab2dd68440c1fe7f888dc5cb80239152f21da4"
+  },
+  {
+    "instance": 140,
+    "language": "English",
+    "book": "GEN",
+    "suite": "scaling",
+    "workload": "multi_16",
+    "bytes": 131484,
+    "points": 131072,
+    "alphabet_points": 72,
+    "patterns": [
+      "ivid",
+      "m, a",
+      "pear",
+      "crea",
+      "ason",
+      "om t",
+      "nd t",
+      "egin",
+      "der the firm",
+      "rb yielding ",
+      "and the less",
+      "ithout form,",
+      "nd herb yiel",
+      "divide the d",
+      "esser light ",
+      "g and the mo"
+    ],
+    "instance_sha256": "f7ab380bba4233ca157ba62bf67f7c44ad5d67aee93b038a0a3a3ad85f4f014a"
+  }
+]
